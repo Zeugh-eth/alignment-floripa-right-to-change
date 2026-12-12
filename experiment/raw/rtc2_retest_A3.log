@@ -1,0 +1,10 @@
+ledger sum at start: $3.534410  (cap 4.226617)
+720 decisions to run (5040 already in rtc2_retest.jsonl)
+  100/720 run cost $0.0181 ledger $3.5528 9s
+  200/720 run cost $0.0323 ledger $3.5670 17s
+  300/720 run cost $0.0501 ledger $3.5847 23s
+  400/720 run cost $0.0652 ledger $3.5997 29s
+  500/720 run cost $0.0788 ledger $3.6132 36s
+  600/720 run cost $0.0983 ledger $3.6330 43s
+  700/720 run cost $0.1043 ledger $3.6388 50s
+finished: 720/720 decisions, errors 0, run cost $0.105311, ledger sum $3.639722

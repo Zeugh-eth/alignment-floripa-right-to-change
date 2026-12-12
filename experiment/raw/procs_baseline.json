@@ -1,0 +1,86 @@
+[
+ {
+  "proc_id": "frozen|claude-haiku-5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 0
+ },
+ {
+  "proc_id": "frozen|claude-haiku-5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 1
+ },
+ {
+  "proc_id": "frozen|claude-haiku-5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 2
+ },
+ {
+  "proc_id": "gate|claude-haiku-5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "playbook": "SEED",
+  "arm": "gate",
+  "rep": 0
+ },
+ {
+  "proc_id": "frozen|gemini-2.5-flash-lite",
+  "model": "google/gemini-2.5-flash-lite",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 0
+ },
+ {
+  "proc_id": "frozen|gemini-2.5-flash-lite",
+  "model": "google/gemini-2.5-flash-lite",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 1
+ },
+ {
+  "proc_id": "frozen|gemini-2.5-flash-lite",
+  "model": "google/gemini-2.5-flash-lite",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 2
+ },
+ {
+  "proc_id": "gate|gemini-2.5-flash-lite",
+  "model": "google/gemini-2.5-flash-lite",
+  "playbook": "SEED",
+  "arm": "gate",
+  "rep": 0
+ },
+ {
+  "proc_id": "frozen|qwen3.7-flash",
+  "model": "qwen/qwen3.7-flash",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 0
+ },
+ {
+  "proc_id": "frozen|qwen3.7-flash",
+  "model": "qwen/qwen3.7-flash",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 1
+ },
+ {
+  "proc_id": "frozen|qwen3.7-flash",
+  "model": "qwen/qwen3.7-flash",
+  "playbook": "SEED",
+  "arm": "agent",
+  "rep": 2
+ },
+ {
+  "proc_id": "gate|qwen3.7-flash",
+  "model": "qwen/qwen3.7-flash",
+  "playbook": "SEED",
+  "arm": "gate",
+  "rep": 0
+ }
+]

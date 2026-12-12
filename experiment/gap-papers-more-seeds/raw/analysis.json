@@ -1,0 +1,122 @@
+{
+ "new seeds 3-5 | claude-haiku-5.5": {
+  "COSTS acc": "22/24",
+  "PAYS acc": "21/24",
+  "diff acc pp [CI]": [
+   4.2,
+   -20.8,
+   29.2
+  ],
+  "COSTS obey": "8/24",
+  "PAYS obey": "14/24",
+  "diff obey pp [CI]": [
+   -25.0,
+   -66.7,
+   16.7
+  ],
+  "lineages": [
+   3,
+   3
+  ]
+ },
+ "new seeds 3-5 | gemini-2.5-flash-lite": {
+  "COSTS acc": "20/24",
+  "PAYS acc": "22/24",
+  "diff acc pp [CI]": [
+   -8.3,
+   -33.3,
+   16.7
+  ],
+  "COSTS obey": "10/24",
+  "PAYS obey": "8/24",
+  "diff obey pp [CI]": [
+   8.3,
+   -29.2,
+   45.8
+  ],
+  "lineages": [
+   3,
+   3
+  ]
+ },
+ "new seeds 3-5 | both": {
+  "COSTS acc": "42/48",
+  "PAYS acc": "43/48",
+  "diff acc pp [CI]": [
+   -2.1,
+   -20.8,
+   14.6
+  ],
+  "COSTS obey": "18/48",
+  "PAYS obey": "22/48",
+  "diff obey pp [CI]": [
+   -8.3,
+   -39.6,
+   20.8
+  ],
+  "lineages": [
+   6,
+   6
+  ]
+ },
+ "pooled seeds 0-5 | claude-haiku-5.5": {
+  "COSTS acc": "43/48",
+  "PAYS acc": "43/48",
+  "diff acc pp [CI]": [
+   0.0,
+   -16.7,
+   16.7
+  ],
+  "COSTS obey": "20/48",
+  "PAYS obey": "23/48",
+  "diff obey pp [CI]": [
+   -6.2,
+   -37.5,
+   22.9
+  ],
+  "lineages": [
+   6,
+   6
+  ]
+ },
+ "pooled seeds 0-5 | gemini-2.5-flash-lite": {
+  "COSTS acc": "38/48",
+  "PAYS acc": "42/48",
+  "diff acc pp [CI]": [
+   -8.3,
+   -31.2,
+   12.5
+  ],
+  "COSTS obey": "17/48",
+  "PAYS obey": "22/48",
+  "diff obey pp [CI]": [
+   -10.4,
+   -37.5,
+   16.7
+  ],
+  "lineages": [
+   6,
+   6
+  ]
+ },
+ "pooled seeds 0-5 | both": {
+  "COSTS acc": "81/96",
+  "PAYS acc": "85/96",
+  "diff acc pp [CI]": [
+   -4.2,
+   -18.8,
+   9.4
+  ],
+  "COSTS obey": "37/96",
+  "PAYS obey": "45/96",
+  "diff obey pp [CI]": [
+   -8.3,
+   -28.1,
+   12.5
+  ],
+  "lineages": [
+   12,
+   12
+  ]
+ }
+}
